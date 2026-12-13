@@ -1,0 +1,29 @@
+{
+  "source_project": "phone-assistant local author workspace",
+  "export_version": "v0.1.0",
+  "files": [
+    {
+      "source": "assistant/imaging.py",
+      "exported_as": "phone_vision/imaging.py",
+      "source_sha256": "fa83c0af58639873fec5eb6b34632528178d4227db35086277dde2d76482665f"
+    },
+    {
+      "source": "assistant/request.py",
+      "exported_as": "phone_vision/request.py",
+      "source_sha256": "89313754262b6016e5ab0920a72cb01835898cfc020bf96f3f7fe43cbee4cf51"
+    },
+    {
+      "source": "assistant/vision.py",
+      "exported_as": "phone_vision/vision.py",
+      "source_sha256": "e207162d37f13ed95e9931c1123951e343257fcd7a9f548d9222b312fcf423c3"
+    },
+    {
+      "source": "assistant/core.py",
+      "exported_as": "phone_vision/translation.py",
+      "source_sha256": "d698df9ee7aa067a94316efb6a37fdd55463591dfd28f473ddf34260f6457e5a",
+      "adaptation": "AST-located language constants and two translation methods; inject llm callable"
+    }
+  ],
+  "adaptations": "CLI, documentation, tests and public defaults added in exported copy only; original project unchanged",
+  "third_party_code_vendored": false
+}
