@@ -4,12 +4,12 @@
   "owner": "sunhighy-oss",
   "repository_name": "phone-vision-tools",
   "planned_url": "https://github.com/sunhighy-oss/phone-vision-tools",
-  "public_url": null,
-  "published": false,
+  "public_url": "https://github.com/sunhighy-oss/phone-vision-tools",
+  "published": true,
   "scope": "OCR语言检查与文字提取、18种翻译目标、图像请求及按需视觉服务组件；不包含模型权重。",
   "license": "Apache-2.0 for project code; external components retain their licenses",
   "validation": "passed_with_explicit_limits",
-  "github_actions": "not_run",
+  "github_actions": "not_verified",
   "device_validation": "not_performed_for_this_export",
   "original_app_modified": false,
   "local_tests": {
@@ -20,5 +20,8 @@
     "errors": 0
   },
   "android_sdk_build": "not_applicable",
-  "android_lint": "not_applicable"
+  "android_lint": "not_applicable",
+  "release_url": "https://github.com/sunhighy-oss/phone-vision-tools/releases/tag/v0.1.0",
+  "published_tag": "v0.1.0",
+  "tag_commit": "a7022ad9ec16aa16c8c3914460f8432846736c12"
 }
